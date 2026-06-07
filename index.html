@@ -1,0 +1,24 @@
+
+<!DOCTYPE html><html><head><meta charset="UTF-8">
+<title>Visa Verification Demo</title>
+<style>
+body{font-family:Arial;background:#f4f4f4} .box{max-width:600px;margin:40px auto;background:#fff;padding:20px}
+</style></head><body>
+<div class="box">
+<h2>Visa Invitation Verification Portal (Demo)</h2>
+<p><b>Not an Official Government Website</b></p>
+<input id="name" placeholder="Full Name"><br><br>
+<input id="passport" placeholder="Passport Number"><br><br>
+<input id="app" placeholder="Application Number"><br><br>
+<button onclick="verify()">Verify</button>
+<p id="result"></p>
+<p><a href="admin.html">Admin Login</a></p>
+</div>
+<script>
+function verify(){
+ if(name.value && passport.value && app.value)
+  result.innerHTML="✅ Visa Invitation Verified (Demo)";
+ else result.innerHTML="Please fill all fields.";
+}
+</script>
+</body></html>

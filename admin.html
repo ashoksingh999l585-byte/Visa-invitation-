@@ -1,0 +1,16 @@
+
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Admin Login</title></head>
+<body>
+<h2>Admin Login (Demo)</h2>
+<input id="u" placeholder="Username"><br><br>
+<input id="p" type="password" placeholder="Password"><br><br>
+<button onclick="login()">Login</button>
+<script>
+function login(){
+ if(u.value==="admin" && p.value==="admin123"){
+   localStorage.setItem("loggedin","yes");
+   location.href="dashboard.html";
+ } else alert("Invalid credentials");
+}
+</script>
+</body></html>

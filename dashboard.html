@@ -1,0 +1,16 @@
+
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Dashboard</title></head>
+<body>
+<h2>Admin Dashboard (Demo)</h2>
+<p>Demo record management area.</p>
+<ul>
+<li>Add Visa Invitation Records</li>
+<li>View Records</li>
+<li>Delete Records</li>
+</ul>
+<button onclick="logout()">Logout</button>
+<script>
+if(localStorage.getItem("loggedin")!=="yes"){location.href="admin.html";}
+function logout(){localStorage.removeItem("loggedin");location.href="admin.html";}
+</script>
+</body></html>
